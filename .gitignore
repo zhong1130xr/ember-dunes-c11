@@ -1,0 +1,11 @@
+/out/
+node_modules/
+.env
+.env.*
+*.key
+*keypair*.json
+wallet.json
+credentials
+transcripts*.tar.gz
+*.jsonl
+makefun-run.json
